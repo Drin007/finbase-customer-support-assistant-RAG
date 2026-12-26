@@ -1,0 +1,12 @@
+{
+  "name": "finbase-rag-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js + React + Python FastAPI LangChain FinBase Grounded RAG Studio",
+  "scripts": {
+    "build:frontend": "cd frontend && npm run build",
+    "dev": "node server.js --dev",
+    "start": "node server.js",
+    "test:backend": "cd backend && ./venv/bin/pytest -v"
+  }
+}

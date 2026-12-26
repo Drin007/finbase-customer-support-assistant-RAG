@@ -1,0 +1,28 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+
+# Environment & Secrets
+.env
+*.env.local
+backend/data/akm_secrets.json
+
+# Runtime Data & Vector Stores (reproducible from uploaded docs)
+backend/vector_store/
+backend/data/storage/
+backend/data/uploads/
+backend/data/finbase_rag.db*
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / Editors
+.DS_Store
+*.log
