@@ -2,6 +2,10 @@
 
 FinBase RAG Studio implements a **zero-hallucination, governance-aware Retrieval-Augmented Generation (RAG)** pipeline orchestrated with **LangChain**, **ChromaDB**, **BM25**, and **FastAPI**.
 
+**Live URLs:**
+- **Primary Live URL (Cloudflare Tunnel):** https://pat-comm-webster-directors.trycloudflare.com
+- **Render URL:** https://finbase-customer-support-assistant-rag.onrender.com
+
 ---
 
 ## 1. End-to-End Architecture Overview

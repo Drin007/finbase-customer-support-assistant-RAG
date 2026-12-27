@@ -2,6 +2,11 @@
 
 A full-stack, zero-hallucination Retrieval-Augmented Generation (RAG) platform built with **React**, **Node.js**, **Python FastAPI**, **LangChain**, **ChromaDB**, **Sentence-Transformers**, and **BM25 Hybrid Retrieval** using the FinBase financial policy knowledge base (`sample_1.pdf` – `sample_6.pdf`).
 
+## Live Deployment URLs
+
+- **Live App (Cloudflare Tunnel):** https://pat-comm-webster-directors.trycloudflare.com
+- **Render Deployment:** https://finbase-customer-support-assistant-rag.onrender.com *(Note: Render's free tier has a 512 MB RAM limit, which causes out-of-memory restarts when loading PyTorch, `all-MiniLM-L6-v2`, and ChromaDB; therefore the Cloudflare Tunnel URL is used for the active live deployment.)*
+
 ---
 
 ## 1. Key Capabilities

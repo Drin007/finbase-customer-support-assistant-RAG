@@ -2,6 +2,10 @@
 
 All backend settings are managed through Pydantic Settings in `backend/app/config.py` and loaded from `backend/.env` (template at `backend/.env.example`). Node.js gateway settings are read from process environment variables in `server.js`.
 
+**Live URLs:**
+- **Primary Live URL (Cloudflare Tunnel):** https://pat-comm-webster-directors.trycloudflare.com
+- **Render URL:** https://finbase-customer-support-assistant-rag.onrender.com
+
 ---
 
 ## 1. Backend Environment Variables (`backend/.env`)

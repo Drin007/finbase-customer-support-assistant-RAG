@@ -2,6 +2,11 @@
 
 This guide covers setting up, running, and testing **FinBase RAG Studio** locally on macOS or Linux.
 
+## Live URLs
+
+- **Primary Live URL (Cloudflare Tunnel):** https://pat-comm-webster-directors.trycloudflare.com
+- **Render URL:** https://finbase-customer-support-assistant-rag.onrender.com
+
 ---
 
 ## 1. Prerequisites
