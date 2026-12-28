@@ -3,7 +3,7 @@
 The FastAPI backend exposes REST endpoints under `/api/*`, automatically proxied by the Node.js gateway (`http://127.0.0.1:3000/api/*` in production or Vite in dev mode).
 
 **Live URLs:**
-- **Primary Live URL (Cloudflare Tunnel):** https://pat-comm-webster-directors.trycloudflare.com
+- **Primary Live URL (Cloudflare Tunnel):** https://tigers-shades-yield-outlets.trycloudflare.com/finbase/query
 - **Render URL:** https://finbase-customer-support-assistant-rag.onrender.com
 
 Interactive OpenAPI / Swagger documentation is available locally at:

@@ -3,7 +3,7 @@
 This document describes the embedding model, vector store, lexical index, relational database, and dynamic LLM provider integration used in **FinBase RAG Studio**.
 
 **Live URLs:**
-- **Primary Live URL (Cloudflare Tunnel):** https://pat-comm-webster-directors.trycloudflare.com
+- **Primary Live URL (Cloudflare Tunnel):** https://tigers-shades-yield-outlets.trycloudflare.com/finbase/query
 - **Render URL:** https://finbase-customer-support-assistant-rag.onrender.com
 
 ---

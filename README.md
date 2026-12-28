@@ -4,7 +4,7 @@ A full-stack, zero-hallucination Retrieval-Augmented Generation (RAG) platform b
 
 ## Live Deployment URLs
 
-- **Live App (Cloudflare Tunnel):** https://pat-comm-webster-directors.trycloudflare.com
+- **Live App (Cloudflare Tunnel):** https://tigers-shades-yield-outlets.trycloudflare.com/finbase/query
 - **Render Deployment:** https://finbase-customer-support-assistant-rag.onrender.com *(Note: Render's free tier has a 512 MB RAM limit, which causes out-of-memory restarts when loading PyTorch, `all-MiniLM-L6-v2`, and ChromaDB; therefore the Cloudflare Tunnel URL is used for the active live deployment.)*
 
 ---
